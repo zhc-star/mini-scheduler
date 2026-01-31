@@ -1,4 +1,4 @@
-package com.zhc.schedule;
+package com.zhc.scheduler;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;

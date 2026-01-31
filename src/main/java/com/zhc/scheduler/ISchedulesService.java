@@ -1,4 +1,4 @@
-package com.zhc.schedule;
+package com.zhc.scheduler;
 
 public interface ISchedulesService{
 
